@@ -1,0 +1,140 @@
+/* ===== Reset básico ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: "Segoe UI", Verdana, Arial, sans-serif;
+    color: #1e2a30;
+    background: linear-gradient(180deg, #e0f7fa 0%, #f7fbfc 35%, #fdf6e3 100%);
+    background-attachment: fixed;
+    line-height: 1.6;
+}
+
+/* ===== Título principal ===== */
+h1 {
+    text-align: center;
+    color: #ffffff;
+    background: linear-gradient(135deg, #0f8b8d, #16c2c4);
+    padding: 22px 16px;
+    border-radius: 16px;
+    max-width: 720px;
+    margin: 0 auto 20px;
+    box-shadow: 0 6px 18px rgba(15, 139, 141, 0.35);
+    letter-spacing: 0.5px;
+}
+
+/* ===== Links de navegação (voltar para início) ===== */
+body > p {
+    text-align: center;
+    margin: 0 auto 24px;
+}
+
+body > p a {
+    display: inline-block;
+    color: #0f8b8d;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 18px;
+    border: 2px solid #0f8b8d;
+    border-radius: 999px;
+    background-color: #ffffff;
+    transition: all 0.2s ease-in-out;
+}
+
+body > p a:hover {
+    background-color: #0f8b8d;
+    color: #ffffff;
+}
+
+/* ===== Linhas divisórias ===== */
+hr {
+    max-width: 720px;
+    margin: 32px auto;
+    border: none;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #f4a261, transparent);
+}
+
+/* ===== Conteúdo principal ===== */
+main {
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+main > h2 {
+    color: #0f8b8d;
+    border-left: 6px solid #f4a261;
+    padding-left: 12px;
+    margin-top: 0;
+    font-size: 1.5rem;
+}
+
+main > h3 {
+    color: #e07a2c;
+    margin-top: 28px;
+}
+
+p {
+    background-color: #ffffffcc;
+    padding: 16px 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+/* ===== Foto de perfil ===== */
+main > h2:first-of-type + img {
+    display: block;
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+    margin: 0 auto;
+    border-radius: 50%;
+    border: 4px solid #16c2c4;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+    padding: 4px;
+    background-color: #ffffff;
+}
+
+/* ===== Listas ===== */
+ul,
+ol {
+    background-color: #ffffffcc;
+    padding: 20px 20px 20px 44px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+li > i {
+    color: #2a6f6f;
+}
+
+/* ===== Imagens dentro do conteúdo ===== */
+main img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+    display: inline-block;
+    margin-top: 6px;
+}
+
+main a {
+    text-decoration: none;
+}
+
+main img:hover {
+    transform: scale(1.02);
+    transition: transform 0.2s ease-in-out;
+}
+
+/* ===== Rodapé ===== */
+body > br {
+    display: none;
+}
