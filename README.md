@@ -14,3 +14,5 @@ Nicolas Delecrode Zampieri
 Letícia Rodrigues Naumes  
 Angella Cristina Rocha Paolillo  
 Nicholas Pereira Cavancanti Amaral
+
+// em novo repositorio
